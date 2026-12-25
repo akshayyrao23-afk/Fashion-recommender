@@ -1,0 +1,22 @@
+# Large file hosted on Hugging Face
+embeddngs.pkl
+
+uploads/
+
+# Virtual environment
+.venv/
+venv/
+
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# IDE files
+.idea/
+
+# Temporary files
+.DS_Store
