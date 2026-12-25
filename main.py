@@ -17,7 +17,7 @@ from huggingface_hub import hf_hub_download
 embeddings_path = hf_hub_download(
     repo_id="theakshayx/fashion-recommender-assets",
     filename="embeddngs.pkl",
-    token=True
+    token=False
 )
 
 features_list = np.array(pickle.load(open(embeddings_path, 'rb')))
